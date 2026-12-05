@@ -88,5 +88,11 @@
     "description": "Node-based material design",
     "repo": "storytold/materialcraft",
     "asset": "^materialcraft-web-.*\\.zip$"
+  },
+  "anicraft": {
+    "name": "AniCraft",
+    "description": "2D animation and motion design",
+    "repo": "storytold/anicraft",
+    "asset": "^anicraft-web-.*\\.zip$"
   }
 }

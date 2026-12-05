@@ -28,3 +28,4 @@ The container speaks plain HTTP on port 8080, so put a TLS-terminating reverse p
 ## Add a tool
 
 Add an entry to [server/tools.json](server/tools.json) with the repo and a regex for the web-build release asset.
+For example, AniCraft is registered as `anicraft` with `storytold/anicraft` and the asset pattern `^anicraft-web-.*\.zip$`.
